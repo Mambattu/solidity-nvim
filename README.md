@@ -2,7 +2,7 @@
 
 A thin Neovim layer for Solidity: Foundry/Hardhat project detection and `:SolCompile` / `:SolTest`
 that fill the quickfix list from solc/forge/hardhat output. Sibling of
-[solidity-orca](https://github.com/abipalli/solidity-orca), which targets the Orca IDE.
+[solidity-orca](https://github.com/Mambattu/solidity-orca), which targets the Orca IDE.
 
 > **Status: M0/M2-lite scaffold.** It deliberately does **not** reimplement language features.
 > Use the existing ecosystem for those; see "Recommended setup" and `docs/neovim-research.md` in
