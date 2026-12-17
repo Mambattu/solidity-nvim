@@ -1,0 +1,12 @@
+Compiling 2 files with Solc 0.8.24
+Error (7576): Undeclared identifier.
+ --> src/Counter.sol:10:9:
+  |
+10|         foo = 1;
+  |         ^^^
+
+Warning (2072): Unused local variable.
+  --> src/Counter.sol:12:9:
+   |
+12 |         uint256 x = 1;
+   |         ^^^^^^^^^

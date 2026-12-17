@@ -1,0 +1,5 @@
+[31mParserError[0m: Expected ';' but got '}'
+ --> contracts/A.sol:5:3:
+  |
+5 |   }
+  |   ^
